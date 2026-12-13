@@ -1,0 +1,17 @@
+# Tested with Python 3.12 (the notebook was first run on Python 3.12.3).
+# Install with:  pip install -r requirements.txt
+# XGBoost and LightGBM on macOS also need OpenMP:  brew install libomp
+#
+# These versions run the whole notebook end to end. The exact XGBoost-based
+# numbers can still shift slightly between library versions and platforms;
+# see "Environment" in README.md.
+numpy==2.5.5
+pandas==3.1.2
+scipy==1.18.1
+scikit-learn==1.10.0
+xgboost==3.4.1
+lightgbm==4.7.0
+interpret-core==0.7.8
+shap==0.54.1
+lime==0.2.0.1
+matplotlib==3.11.2
